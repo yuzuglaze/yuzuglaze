@@ -5,19 +5,15 @@
 - 🌱 I’m currently learning Web Development
 - 👩🏻‍💻 My coding skillset:
 
-  - ★ Web Development
-  - ★ JavaScript
-  - ★ HTML and CSS
+  - ★ Web Development using JavaScript, HTML and CSS
   - ★ Bootstrap
-  - ★ Experience with development blockchains: Ganache, Truffle, etc.
   - ★ Experience using IDEs like Remix Ethereum IDE and Visual Studio Code.
 - ✏️ My hobbies:
   - ⊛ Art and animation
-  - ⊛ Writing my stories
-  - ⊛ Reading webcomics 🧜🏻
+  - ⊛ Game development
+  - ⊛ Writing stories
 - ✨ Things I like:
   - ♡ Cats
-  - ♡ Bunnies (baby and wild ones especially)
   - ♡ Red pandas
-  - ♡ Making games
-- 🫧 Magical Girl Patrol leader
+  - ♡ Reading webcomics 🧜🏻
+  - ♡ Watching animation
